@@ -271,7 +271,7 @@ ${table('The four risk labels used on every step', ['Label', 'Meaning', 'Example
 <h2 id="links">External links</h2>
 <p>We link to other websites only where they add information. We have no control over their content and are not responsible for it.</p>
 <h2 id="disputes">Consumer disputes</h2>
-<p>This website does not sell goods or services to consumers.</p>`)}`
+<p>All diagnostic steps are free. The link to the printed planner leads to a separate digital download sold by AdStern.</p>`)}`
   };
 
   const privacy = {
